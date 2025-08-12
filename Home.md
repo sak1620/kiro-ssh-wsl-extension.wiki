@@ -1,3 +1,6 @@
+<!-- This page is automatically generated from docs/Home.md -->
+<!-- Last updated: 2025-08-12T12:35:27.778Z -->
+
 # SSH & WSL Remote Development Extension - Documentation
 
 Welcome to the comprehensive documentation for the SSH & WSL Remote Development Extension for Kiro IDE.
